@@ -1,0 +1,12 @@
+apiVersion: ai.kube-self-control.local/v1alpha1
+kind: ClusterObserver
+metadata:
+  labels:
+    app.kubernetes.io/name: clusterobserver
+    app.kubernetes.io/managed-by: kustomize
+  name: clusterobserver-sample
+spec:
+  targetNamespaces:
+    - "default"
+  aiEndpointUrl: "http://localhost:11434"
+  modelName: "llama3.2:3b"
